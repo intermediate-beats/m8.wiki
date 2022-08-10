@@ -1,7 +1,7 @@
 # `MOD` to `PIT` (pitch)
 The freely assignable `MOD` 1-4 parameters can be assigned to `PIT` (pitch) to create chords or note shapes. It works particularly well for algorithms 07 and 0B as described below.
  
-Note that offsetting the `MOD` above 0 will allows for negative offsets (i.e. `FF-80` for -1 - -80). `0C` (12) is a particularly intuitive value here, as this is an octave, making it easy to compensate using lower note values (by dropping an octave) or ratios (by dividing by 2).
+Note that offsetting the `MOD` above 0 will allows for negative offsets (i.e. `FF-80` for negative values from -1 through -80). `0C` (12) is a particularly intuitive value here, as this is an octave, making it easy to compensate using lower note values (by dropping an octave) or ratios (by dividing by 2).
 
 ## Algorithm 07
 Algorithm 07 (`[A > B] + [C > D]`) has 2 parallel 2-operator pairs. 
