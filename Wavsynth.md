@@ -1,0 +1,2 @@
+# Filter keytracking
+Use the M8 filter types. These types are only available on the Wavsynth. It would appear (unconfirmed - source please?) that these are rendered as part of the cycle of the waveform, a la LSDJ's PCM channel. These tend to be dirtier than the other filter types, and respond to e.g. the degrade parameter. These can be useful for textures where it is desired that the filter harmonics respond to key changes in a linear fashion, as opposed to the static nonlinear settings of the other filters that do not respond to the instrument's note.
