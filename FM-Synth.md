@@ -24,6 +24,8 @@ Coupled with the `PIT` destination for `MOD`, this algorithm can create 4-note c
 
 Similar to Algorithm 07 (produced two-pitch combinations), except `C` and `D` are modulated by the same 2-OP `A > B` combination. 
 
-## Algorithms 8, 9, A: `[A > B] + [A > C] + [A > D]`, `[A > B] + [A > C] + D`, `[A > B] + C + D`, 
+## Algorithms `08`, `09`, `0A`
+
+`[A > B] + [A > C] + [A > D]`, `[A > B] + [A > C] + D`, `[A > B] + C + D`, 
 
 Similar to `0B`, but only has 3 notes. Gives up a note for a modulator (`A`) used on all three, first two, or just the first voice.
